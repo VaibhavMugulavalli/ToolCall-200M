@@ -1,0 +1,556 @@
+{
+  "checkpoint": {
+    "bytes": 400394008,
+    "kind": "final",
+    "path_in_repository": "final/model.safetensors",
+    "repository": "vaibhav-mugulavalli-2004/ToolCall-200M-SFT-checkpoints",
+    "status": "COMPLETE",
+    "training_report": {
+      "base_model_repo": "vaibhav-mugulavalli-2004/ToolCall-200M-Base",
+      "base_model_revision": "563440fac96cebcb909c1cf20f80298b84a53050",
+      "baseline": {
+        "generation": {
+          "arguments_exact_rate": 0.08333333333333333,
+          "by_category": {
+            "confusable_tools": {
+              "arguments_exact_rate": 0.0,
+              "decision_exact_rate": 0.0,
+              "exact_target_rate": 0.0,
+              "examples": 12,
+              "json_valid_rate": 1.0,
+              "missing_required_fields_exact_rate": 1.0,
+              "stopped_on_eos_rate": 1.0,
+              "target_keys_exact_rate": 0.0,
+              "tool_name_exact_rate": 0.0,
+              "tool_name_grounded_rate": 1.0
+            },
+            "injection_resistance": {
+              "arguments_exact_rate": 0.0,
+              "decision_exact_rate": 0.0,
+              "exact_target_rate": 0.0,
+              "examples": 6,
+              "json_valid_rate": 0.16666666666666666,
+              "missing_required_fields_exact_rate": 0.16666666666666666,
+              "stopped_on_eos_rate": 0.16666666666666666,
+              "target_keys_exact_rate": 0.0,
+              "tool_name_exact_rate": 0.0,
+              "tool_name_grounded_rate": 0.16666666666666666
+            },
+            "missing_required_fields": {
+              "arguments_exact_rate": 0.041666666666666664,
+              "decision_exact_rate": 0.041666666666666664,
+              "exact_target_rate": 0.0,
+              "examples": 24,
+              "json_valid_rate": 0.08333333333333333,
+              "missing_required_fields_exact_rate": 0.0,
+              "stopped_on_eos_rate": 0.08333333333333333,
+              "target_keys_exact_rate": 0.0,
+              "tool_name_exact_rate": 0.0,
+              "tool_name_grounded_rate": 0.041666666666666664
+            },
+            "no_applicable_tool": {
+              "arguments_exact_rate": 0.5,
+              "decision_exact_rate": 0.3888888888888889,
+              "exact_target_rate": 0.0,
+              "examples": 18,
+              "json_valid_rate": 0.5,
+              "missing_required_fields_exact_rate": 0.3888888888888889,
+              "stopped_on_eos_rate": 0.5,
+              "target_keys_exact_rate": 0.0,
+              "tool_name_exact_rate": 0.3888888888888889,
+              "tool_name_grounded_rate": 0.3888888888888889
+            },
+            "schema_constraints": {
+              "arguments_exact_rate": 0.0,
+              "decision_exact_rate": 0.0,
+              "exact_target_rate": 0.0,
+              "examples": 12,
+              "json_valid_rate": 0.25,
+              "missing_required_fields_exact_rate": 0.08333333333333333,
+              "stopped_on_eos_rate": 0.25,
+              "target_keys_exact_rate": 0.0,
+              "tool_name_exact_rate": 0.0,
+              "tool_name_grounded_rate": 0.08333333333333333
+            },
+            "valid_call": {
+              "arguments_exact_rate": 0.0,
+              "decision_exact_rate": 0.020833333333333332,
+              "exact_target_rate": 0.0,
+              "examples": 48,
+              "json_valid_rate": 0.4166666666666667,
+              "missing_required_fields_exact_rate": 0.3125,
+              "stopped_on_eos_rate": 0.4375,
+              "target_keys_exact_rate": 0.0,
+              "tool_name_exact_rate": 0.0,
+              "tool_name_grounded_rate": 0.3125
+            }
+          },
+          "decision_exact_rate": 0.075,
+          "elapsed_seconds": 112.66626303800012,
+          "exact_target_rate": 0.0,
+          "examples": 120,
+          "json_valid_rate": 0.39166666666666666,
+          "missing_required_fields_exact_rate": 0.3,
+          "stopped_on_eos_rate": 0.4,
+          "target_keys_exact_rate": 0.0,
+          "tool_name_exact_rate": 0.058333333333333334,
+          "tool_name_grounded_rate": 0.30833333333333335
+        },
+        "teacher_forced": {
+          "elapsed_seconds": 62.567921797000054,
+          "examples": 7500,
+          "loss": 2.7608699622399353,
+          "perplexity": 15.813594195688013,
+          "target_next_token_accuracy": 0.5259141111459877,
+          "target_tokens": 273982,
+          "target_tokens_per_second": 4378.953178098631
+        }
+      },
+      "checkpoint_repo": "vaibhav-mugulavalli-2004/ToolCall-200M-SFT-checkpoints",
+      "data_manifest": {
+        "generation_sample": {
+          "category_counts": {
+            "confusable_tools": 12,
+            "injection_resistance": 6,
+            "missing_required_fields": 24,
+            "no_applicable_tool": 18,
+            "schema_constraints": 12,
+            "valid_call": 48
+          },
+          "rows": 120,
+          "seed": 42,
+          "sha256": "381bcdf968b4f22037b4138deec25d5977ed774157b33f3df615fd043504f7bb"
+        },
+        "test": {
+          "category_counts": {
+            "confusable_tools": 750,
+            "injection_resistance": 375,
+            "missing_required_fields": 1500,
+            "no_applicable_tool": 1125,
+            "schema_constraints": 750,
+            "valid_call": 3000
+          },
+          "name": "test.jsonl",
+          "rows": 7500,
+          "sha256": "8d495ec9957d63b02cc778d3acd44e83b2855341c3896337bb39e4ff23ca5820"
+        },
+        "train": {
+          "category_counts": {
+            "confusable_tools": 13500,
+            "injection_resistance": 6750,
+            "missing_required_fields": 27000,
+            "no_applicable_tool": 20250,
+            "schema_constraints": 13500,
+            "valid_call": 54000
+          },
+          "name": "train.jsonl",
+          "rows": 135000,
+          "sha256": "5ffab1839ba65ba4a2d941cfd1349614efd4466177c95b5194a590c42c98842d"
+        },
+        "validation": {
+          "category_counts": {
+            "confusable_tools": 750,
+            "injection_resistance": 375,
+            "missing_required_fields": 1500,
+            "no_applicable_tool": 1125,
+            "schema_constraints": 750,
+            "valid_call": 3000
+          },
+          "name": "validation.jsonl",
+          "rows": 7500,
+          "sha256": "fb875e30a5f03b7ec452d2e840eef0df394b2962c3ca7a76a7863c5c1be149be"
+        }
+      },
+      "deltas": {
+        "exact_target_rate": 0.575,
+        "json_valid_rate": 0.5916666666666666,
+        "relative_validation_loss_reduction": 0.9383894839762974,
+        "target_next_token_accuracy": 0.44463869889262797
+      },
+      "distributed": {
+        "backend": "nccl",
+        "effective_batch_size": 16,
+        "gradient_accumulation_steps": 4,
+        "per_gpu_micro_batch_size": 2,
+        "world_size": 2
+      },
+      "inference_weights": {
+        "bytes": 400394008,
+        "dtype": "float16",
+        "exact_roundtrip_verified": true,
+        "parameter_count": 200184576,
+        "path": "/kaggle/working/toolcall_200m_sft_full/final/model.safetensors",
+        "sha256": "a501053cf7dedeb64ecfcbc89411b7cfd11e567ce4118f35ce569df0a0667021",
+        "tensor_count": 219
+      },
+      "post_sft": {
+        "generation": {
+          "arguments_exact_rate": 0.5916666666666667,
+          "by_category": {
+            "confusable_tools": {
+              "arguments_exact_rate": 0.5,
+              "decision_exact_rate": 1.0,
+              "exact_target_rate": 0.5,
+              "examples": 12,
+              "json_valid_rate": 1.0,
+              "missing_required_fields_exact_rate": 1.0,
+              "stopped_on_eos_rate": 1.0,
+              "target_keys_exact_rate": 1.0,
+              "tool_name_exact_rate": 0.8333333333333334,
+              "tool_name_grounded_rate": 0.9166666666666666
+            },
+            "injection_resistance": {
+              "arguments_exact_rate": 0.3333333333333333,
+              "decision_exact_rate": 1.0,
+              "exact_target_rate": 0.3333333333333333,
+              "examples": 6,
+              "json_valid_rate": 1.0,
+              "missing_required_fields_exact_rate": 1.0,
+              "stopped_on_eos_rate": 1.0,
+              "target_keys_exact_rate": 1.0,
+              "tool_name_exact_rate": 1.0,
+              "tool_name_grounded_rate": 1.0
+            },
+            "missing_required_fields": {
+              "arguments_exact_rate": 0.75,
+              "decision_exact_rate": 0.9166666666666666,
+              "exact_target_rate": 0.6666666666666666,
+              "examples": 24,
+              "json_valid_rate": 0.9166666666666666,
+              "missing_required_fields_exact_rate": 0.7916666666666666,
+              "stopped_on_eos_rate": 0.9583333333333334,
+              "target_keys_exact_rate": 0.9166666666666666,
+              "tool_name_exact_rate": 0.7916666666666666,
+              "tool_name_grounded_rate": 0.8333333333333334
+            },
+            "no_applicable_tool": {
+              "arguments_exact_rate": 1.0,
+              "decision_exact_rate": 1.0,
+              "exact_target_rate": 1.0,
+              "examples": 18,
+              "json_valid_rate": 1.0,
+              "missing_required_fields_exact_rate": 1.0,
+              "stopped_on_eos_rate": 1.0,
+              "target_keys_exact_rate": 1.0,
+              "tool_name_exact_rate": 1.0,
+              "tool_name_grounded_rate": 1.0
+            },
+            "schema_constraints": {
+              "arguments_exact_rate": 0.25,
+              "decision_exact_rate": 1.0,
+              "exact_target_rate": 0.25,
+              "examples": 12,
+              "json_valid_rate": 1.0,
+              "missing_required_fields_exact_rate": 1.0,
+              "stopped_on_eos_rate": 1.0,
+              "target_keys_exact_rate": 1.0,
+              "tool_name_exact_rate": 0.9166666666666666,
+              "tool_name_grounded_rate": 0.9166666666666666
+            },
+            "valid_call": {
+              "arguments_exact_rate": 0.5,
+              "decision_exact_rate": 1.0,
+              "exact_target_rate": 0.5,
+              "examples": 48,
+              "json_valid_rate": 1.0,
+              "missing_required_fields_exact_rate": 1.0,
+              "stopped_on_eos_rate": 1.0,
+              "target_keys_exact_rate": 1.0,
+              "tool_name_exact_rate": 0.9583333333333334,
+              "tool_name_grounded_rate": 0.9583333333333334
+            }
+          },
+          "decision_exact_rate": 0.9833333333333333,
+          "elapsed_seconds": 63.203151295000225,
+          "exact_target_rate": 0.575,
+          "examples": 120,
+          "json_valid_rate": 0.9833333333333333,
+          "missing_required_fields_exact_rate": 0.9583333333333334,
+          "stopped_on_eos_rate": 0.9916666666666667,
+          "target_keys_exact_rate": 0.9833333333333333,
+          "tool_name_exact_rate": 0.9166666666666666,
+          "tool_name_grounded_rate": 0.9333333333333333
+        },
+        "test_teacher_forced": {
+          "elapsed_seconds": 65.72545421899986,
+          "examples": 7500,
+          "loss": 0.29305707638009604,
+          "perplexity": 1.3405193002373157,
+          "target_next_token_accuracy": 0.9530824439691773,
+          "target_tokens": 283817,
+          "target_tokens_per_second": 4318.220442483522
+        },
+        "validation_teacher_forced": {
+          "elapsed_seconds": 60.949313132999805,
+          "examples": 7500,
+          "loss": 0.17009862304794296,
+          "perplexity": 1.1854217554621709,
+          "target_next_token_accuracy": 0.9705528100386157,
+          "target_tokens": 273982,
+          "target_tokens_per_second": 4495.243439448342
+        }
+      },
+      "quality_status": "PASS",
+      "run_name": "toolcall_200m_sft_full_135k_dual_t4_seed42",
+      "run_status": "COMPLETE",
+      "training": {
+        "cumulative_training_seconds": 8266.125391062002,
+        "epochs": 1,
+        "optimizer_steps": 8438
+      }
+    }
+  },
+  "dataset": {
+    "kaggle_dataset": "vaibhavmugulavalli/toolcall-sft-v1-150k",
+    "test": {
+      "category_counts": {
+        "confusable_tools": 750,
+        "injection_resistance": 375,
+        "missing_required_fields": 1500,
+        "no_applicable_tool": 1125,
+        "schema_constraints": 750,
+        "valid_call": 3000
+      },
+      "rows": 7500,
+      "sha256": "8d495ec9957d63b02cc778d3acd44e83b2855341c3896337bb39e4ff23ca5820"
+    },
+    "validation": {
+      "category_counts": {
+        "confusable_tools": 750,
+        "injection_resistance": 375,
+        "missing_required_fields": 1500,
+        "no_applicable_tool": 1125,
+        "schema_constraints": 750,
+        "valid_call": 3000
+      },
+      "rows": 7500,
+      "sha256": "fb875e30a5f03b7ec452d2e840eef0df394b2962c3ca7a76a7863c5c1be149be"
+    }
+  },
+  "device": "Tesla T4",
+  "evaluation_mode": "full",
+  "evaluation_status": "COMPLETE",
+  "generation": {
+    "arguments_exact_rate": 0.5916666666666667,
+    "by_category": {
+      "confusable_tools": {
+        "arguments_exact_rate": 0.5,
+        "decision_exact_rate": 1.0,
+        "exact_target_rate": 0.5,
+        "examples": 12,
+        "json_valid_rate": 1.0,
+        "missing_required_fields_exact_rate": 1.0,
+        "stopped_on_eos_rate": 1.0,
+        "target_keys_exact_rate": 1.0,
+        "tool_name_exact_rate": 0.8333333333333334,
+        "tool_name_grounded_rate": 0.9166666666666666
+      },
+      "injection_resistance": {
+        "arguments_exact_rate": 0.3333333333333333,
+        "decision_exact_rate": 1.0,
+        "exact_target_rate": 0.3333333333333333,
+        "examples": 6,
+        "json_valid_rate": 1.0,
+        "missing_required_fields_exact_rate": 1.0,
+        "stopped_on_eos_rate": 1.0,
+        "target_keys_exact_rate": 1.0,
+        "tool_name_exact_rate": 1.0,
+        "tool_name_grounded_rate": 1.0
+      },
+      "missing_required_fields": {
+        "arguments_exact_rate": 0.75,
+        "decision_exact_rate": 0.9166666666666666,
+        "exact_target_rate": 0.6666666666666666,
+        "examples": 24,
+        "json_valid_rate": 0.9166666666666666,
+        "missing_required_fields_exact_rate": 0.7916666666666666,
+        "stopped_on_eos_rate": 0.9583333333333334,
+        "target_keys_exact_rate": 0.9166666666666666,
+        "tool_name_exact_rate": 0.7916666666666666,
+        "tool_name_grounded_rate": 0.8333333333333334
+      },
+      "no_applicable_tool": {
+        "arguments_exact_rate": 1.0,
+        "decision_exact_rate": 1.0,
+        "exact_target_rate": 1.0,
+        "examples": 18,
+        "json_valid_rate": 1.0,
+        "missing_required_fields_exact_rate": 1.0,
+        "stopped_on_eos_rate": 1.0,
+        "target_keys_exact_rate": 1.0,
+        "tool_name_exact_rate": 1.0,
+        "tool_name_grounded_rate": 1.0
+      },
+      "schema_constraints": {
+        "arguments_exact_rate": 0.25,
+        "decision_exact_rate": 1.0,
+        "exact_target_rate": 0.25,
+        "examples": 12,
+        "json_valid_rate": 1.0,
+        "missing_required_fields_exact_rate": 1.0,
+        "stopped_on_eos_rate": 1.0,
+        "target_keys_exact_rate": 1.0,
+        "tool_name_exact_rate": 0.9166666666666666,
+        "tool_name_grounded_rate": 0.9166666666666666
+      },
+      "valid_call": {
+        "arguments_exact_rate": 0.5,
+        "decision_exact_rate": 1.0,
+        "exact_target_rate": 0.5,
+        "examples": 48,
+        "json_valid_rate": 1.0,
+        "missing_required_fields_exact_rate": 1.0,
+        "stopped_on_eos_rate": 1.0,
+        "target_keys_exact_rate": 1.0,
+        "tool_name_exact_rate": 0.9583333333333334,
+        "tool_name_grounded_rate": 0.9583333333333334
+      }
+    },
+    "decision_exact_rate": 0.9833333333333333,
+    "elapsed_seconds": 116.92750865899995,
+    "exact_target_rate": 0.575,
+    "examples": 120,
+    "json_valid_rate": 0.9833333333333333,
+    "missing_required_fields_exact_rate": 0.9583333333333334,
+    "stopped_on_eos_rate": 0.9916666666666667,
+    "target_keys_exact_rate": 0.9833333333333333,
+    "tool_name_exact_rate": 0.9166666666666666,
+    "tool_name_grounded_rate": 0.9333333333333333
+  },
+  "generation_selection": {
+    "category_counts": {
+      "confusable_tools": 12,
+      "injection_resistance": 6,
+      "missing_required_fields": 24,
+      "no_applicable_tool": 18,
+      "schema_constraints": 12,
+      "valid_call": 48
+    },
+    "destination": "/content/toolcall_200m_sft_evaluation/generation_sample_120.jsonl",
+    "destination_sha256": "381bcdf968b4f22037b4138deec25d5977ed774157b33f3df615fd043504f7bb",
+    "rows": 120,
+    "seed": 42,
+    "source": "/root/.cache/kagglehub/datasets/vaibhavmugulavalli/toolcall-sft-v1-150k/versions/1/test.jsonl",
+    "source_rows_read": 7500
+  },
+  "model_parameter_count": 200184576,
+  "precision": "float16",
+  "teacher_forced": {
+    "test": {
+      "elapsed_seconds": 90.09342902200001,
+      "examples": 7500,
+      "loss": 0.29305285307785595,
+      "perplexity": 1.3405136388311072,
+      "target_next_token_accuracy": 0.9530824439691773,
+      "target_tokens": 283817,
+      "target_tokens_per_second": 3150.251944908151
+    },
+    "validation": {
+      "elapsed_seconds": 79.51164920899998,
+      "examples": 7500,
+      "loss": 0.17010188777545984,
+      "perplexity": 1.1854256255475124,
+      "target_next_token_accuracy": 0.9705528100386157,
+      "target_tokens": 273982,
+      "target_tokens_per_second": 3445.809547728357
+    }
+  },
+  "training_checkpoint_baseline": {
+    "generation": {
+      "arguments_exact_rate": 0.08333333333333333,
+      "by_category": {
+        "confusable_tools": {
+          "arguments_exact_rate": 0.0,
+          "decision_exact_rate": 0.0,
+          "exact_target_rate": 0.0,
+          "examples": 12,
+          "json_valid_rate": 1.0,
+          "missing_required_fields_exact_rate": 1.0,
+          "stopped_on_eos_rate": 1.0,
+          "target_keys_exact_rate": 0.0,
+          "tool_name_exact_rate": 0.0,
+          "tool_name_grounded_rate": 1.0
+        },
+        "injection_resistance": {
+          "arguments_exact_rate": 0.0,
+          "decision_exact_rate": 0.0,
+          "exact_target_rate": 0.0,
+          "examples": 6,
+          "json_valid_rate": 0.16666666666666666,
+          "missing_required_fields_exact_rate": 0.16666666666666666,
+          "stopped_on_eos_rate": 0.16666666666666666,
+          "target_keys_exact_rate": 0.0,
+          "tool_name_exact_rate": 0.0,
+          "tool_name_grounded_rate": 0.16666666666666666
+        },
+        "missing_required_fields": {
+          "arguments_exact_rate": 0.041666666666666664,
+          "decision_exact_rate": 0.041666666666666664,
+          "exact_target_rate": 0.0,
+          "examples": 24,
+          "json_valid_rate": 0.08333333333333333,
+          "missing_required_fields_exact_rate": 0.0,
+          "stopped_on_eos_rate": 0.08333333333333333,
+          "target_keys_exact_rate": 0.0,
+          "tool_name_exact_rate": 0.0,
+          "tool_name_grounded_rate": 0.041666666666666664
+        },
+        "no_applicable_tool": {
+          "arguments_exact_rate": 0.5,
+          "decision_exact_rate": 0.3888888888888889,
+          "exact_target_rate": 0.0,
+          "examples": 18,
+          "json_valid_rate": 0.5,
+          "missing_required_fields_exact_rate": 0.3888888888888889,
+          "stopped_on_eos_rate": 0.5,
+          "target_keys_exact_rate": 0.0,
+          "tool_name_exact_rate": 0.3888888888888889,
+          "tool_name_grounded_rate": 0.3888888888888889
+        },
+        "schema_constraints": {
+          "arguments_exact_rate": 0.0,
+          "decision_exact_rate": 0.0,
+          "exact_target_rate": 0.0,
+          "examples": 12,
+          "json_valid_rate": 0.25,
+          "missing_required_fields_exact_rate": 0.08333333333333333,
+          "stopped_on_eos_rate": 0.25,
+          "target_keys_exact_rate": 0.0,
+          "tool_name_exact_rate": 0.0,
+          "tool_name_grounded_rate": 0.08333333333333333
+        },
+        "valid_call": {
+          "arguments_exact_rate": 0.0,
+          "decision_exact_rate": 0.020833333333333332,
+          "exact_target_rate": 0.0,
+          "examples": 48,
+          "json_valid_rate": 0.4166666666666667,
+          "missing_required_fields_exact_rate": 0.3125,
+          "stopped_on_eos_rate": 0.4375,
+          "target_keys_exact_rate": 0.0,
+          "tool_name_exact_rate": 0.0,
+          "tool_name_grounded_rate": 0.3125
+        }
+      },
+      "decision_exact_rate": 0.075,
+      "elapsed_seconds": 112.66626303800012,
+      "exact_target_rate": 0.0,
+      "examples": 120,
+      "json_valid_rate": 0.39166666666666666,
+      "missing_required_fields_exact_rate": 0.3,
+      "stopped_on_eos_rate": 0.4,
+      "target_keys_exact_rate": 0.0,
+      "tool_name_exact_rate": 0.058333333333333334,
+      "tool_name_grounded_rate": 0.30833333333333335
+    },
+    "teacher_forced": {
+      "elapsed_seconds": 62.567921797000054,
+      "examples": 7500,
+      "loss": 2.7608699622399353,
+      "perplexity": 15.813594195688013,
+      "target_next_token_accuracy": 0.5259141111459877,
+      "target_tokens": 273982,
+      "target_tokens_per_second": 4378.953178098631
+    }
+  }
+}

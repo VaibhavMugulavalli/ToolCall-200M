@@ -1,0 +1,844 @@
+{
+  "status": "PASS",
+  "started_at_unix": 1786876927.2952952,
+  "settings": {
+    "repo_id": "vaibhav-mugulavalli-2004/ToolCall-200M-checkpoints",
+    "revision": "c2aaf92f60e061867bf360053d7e717a30c58b98",
+    "output_dir": "/content/toolcall_200m_qualification",
+    "corpus_root": "/content/toolcall_validation",
+    "max_new_tokens": 64,
+    "validation_sequences": 256,
+    "validation_batch_size": 2,
+    "validation_loss_tolerance": 0.03,
+    "require_validation": true,
+    "seed": 42
+  },
+  "checks": [
+    {
+      "name": "cuda_available",
+      "passed": true,
+      "required": true,
+      "details": "In Colab select Runtime > Change runtime type > T4 GPU (one T4 is sufficient)"
+    },
+    {
+      "name": "repository_revision",
+      "passed": true,
+      "required": true,
+      "details": {
+        "requested": "c2aaf92f60e061867bf360053d7e717a30c58b98",
+        "resolved": "c2aaf92f60e061867bf360053d7e717a30c58b98"
+      }
+    },
+    {
+      "name": "required_repository_files",
+      "passed": true,
+      "required": true,
+      "details": {
+        "missing": []
+      }
+    },
+    {
+      "name": "optimizer_states_not_selected",
+      "passed": true,
+      "required": true,
+      "details": "Only the 400 MB model state and small artifacts will be downloaded"
+    },
+    {
+      "name": "checkpoint_repository_size",
+      "passed": true,
+      "required": true,
+      "details": {
+        "actual": 400463445,
+        "expected": 400463445
+      }
+    },
+    {
+      "name": "checkpoint_download_size",
+      "passed": true,
+      "required": true,
+      "details": {
+        "downloaded": 400463445,
+        "repository": 400463445
+      }
+    },
+    {
+      "name": "checkpoint_sha256",
+      "passed": true,
+      "required": true,
+      "details": {
+        "actual": "4996ff7fceba63a2a2fecda6169f60275d6e7fccf31f881c5997a04f87be7852",
+        "expected": "4996ff7fceba63a2a2fecda6169f60275d6e7fccf31f881c5997a04f87be7852"
+      }
+    },
+    {
+      "name": "tokenizer_sha256",
+      "passed": true,
+      "required": true,
+      "details": {
+        "actual": "427581f5bf5a38ab9ce5b8900fead0780baae72cdef5e0b1761da6349302ff2b",
+        "expected": "427581f5bf5a38ab9ce5b8900fead0780baae72cdef5e0b1761da6349302ff2b"
+      }
+    },
+    {
+      "name": "model_config_exact",
+      "passed": true,
+      "required": true,
+      "details": "Exact"
+    },
+    {
+      "name": "run_config_matches_model_config",
+      "passed": true,
+      "required": true,
+      "details": "Exact"
+    },
+    {
+      "name": "manifest_parameter_count",
+      "passed": true,
+      "required": true,
+      "details": 200184576
+    },
+    {
+      "name": "planned_optimizer_steps",
+      "passed": true,
+      "required": true,
+      "details": {
+        "gradient_accumulation_steps": 32,
+        "micro_batch_size_per_gpu": 2,
+        "optimizer_steps": 15281,
+        "prediction_tokens_per_step": 262144,
+        "sequence_length": 2048,
+        "source_tokens_per_step": 262272,
+        "total_prediction_tokens": 4005822464,
+        "total_source_tokens": 4007778432,
+        "unused_source_tokens": 56640,
+        "warmup_steps": 306,
+        "world_size": 2
+      }
+    },
+    {
+      "name": "planned_prediction_tokens",
+      "passed": true,
+      "required": true,
+      "details": 4005822464
+    },
+    {
+      "name": "latest_checkpoint_tag",
+      "passed": true,
+      "required": true,
+      "details": "global_step00015281"
+    },
+    {
+      "name": "summary_reached_final_step",
+      "passed": true,
+      "required": true,
+      "details": {
+        "step": 15281,
+        "total": 15281
+      }
+    },
+    {
+      "name": "summary_reached_token_budget",
+      "passed": true,
+      "required": true,
+      "details": {
+        "seen": 4005822464,
+        "total": 4005822464,
+        "progress": 1.0
+      }
+    },
+    {
+      "name": "completed_checkpoint_event",
+      "passed": true,
+      "required": true,
+      "details": {
+        "event": "checkpoint_saved",
+        "optimizer_step": 15281,
+        "prediction_tokens_seen": 4005822464,
+        "reason": "completed",
+        "sync_to_hub": true,
+        "tag": "global_step00015281",
+        "timestamp": "2026-08-16T09:00:38.529066+00:00",
+        "type": "event"
+      }
+    },
+    {
+      "name": "no_recorded_fp16_overflow",
+      "passed": true,
+      "required": true,
+      "details": {
+        "overflow_rows": 0
+      }
+    },
+    {
+      "name": "recorded_final_general_validation",
+      "passed": true,
+      "required": true,
+      "details": {
+        "loss": 3.1373748779296875,
+        "optimizer_step": 15281,
+        "perplexity": 23.043295925752464,
+        "prediction_tokens_seen": 4005822464,
+        "split": "general_final",
+        "tokens_evaluated": 524288,
+        "type": "validation"
+      }
+    },
+    {
+      "name": "recorded_final_structured_validation",
+      "passed": true,
+      "required": true,
+      "details": {
+        "loss": 0.9478225708007812,
+        "optimizer_step": 15281,
+        "perplexity": 2.580085584837015,
+        "prediction_tokens_seen": 4005822464,
+        "split": "structured_final",
+        "tokens_evaluated": 524288,
+        "type": "validation"
+      }
+    },
+    {
+      "name": "tokenizer_load",
+      "passed": true,
+      "required": true,
+      "details": "/content/toolcall_200m_qualification/hf_checkpoint/artifacts/toolcall_spm_32k.model"
+    },
+    {
+      "name": "tokenizer_vocab_size",
+      "passed": true,
+      "required": true,
+      "details": 32000
+    },
+    {
+      "name": "tokenizer_nonempty_and_in_range",
+      "passed": true,
+      "required": true,
+      "details": [
+        {
+          "text": "The capital of France is Paris.",
+          "token_count": 7,
+          "min_id": 307,
+          "max_id": 31923,
+          "decoded": "The capital of France is Paris."
+        },
+        {
+          "text": "def fibonacci(n):",
+          "token_count": 6,
+          "min_id": 498,
+          "max_id": 31934,
+          "decoded": "def fibonacci(n):"
+        },
+        {
+          "text": "{\"name\":\"calendar.create_event\",\"arguments\":{\"title\":\"Project sync\"}}",
+          "token_count": 16,
+          "min_id": 329,
+          "max_id": 31927,
+          "decoded": "{\"name\":\"calendar.create_event\",\"arguments\":{\"title\":\"Project sync\"}}"
+        },
+        {
+          "text": "<|user|> Schedule a project meeting tomorrow at 3 PM. <|assistant|>",
+          "token_count": 13,
+          "min_id": 5,
+          "max_id": 31923,
+          "decoded": "<|user|> Schedule a project meeting tomorrow at 3 PM. <|assistant|>"
+        }
+      ]
+    },
+    {
+      "name": "state_tensor_parameter_count",
+      "passed": true,
+      "required": true,
+      "details": 200184576
+    },
+    {
+      "name": "state_tensor_finite",
+      "passed": true,
+      "required": true,
+      "details": "No NaN/Inf values"
+    },
+    {
+      "name": "state_no_fully_zero_tensor",
+      "passed": true,
+      "required": true,
+      "details": "None"
+    },
+    {
+      "name": "constructed_model_parameter_count",
+      "passed": true,
+      "required": true,
+      "details": 200184576
+    },
+    {
+      "name": "state_keys_and_shapes_exact",
+      "passed": true,
+      "required": true,
+      "details": {
+        "missing": [],
+        "unexpected": [],
+        "shape_mismatches": {},
+        "expected_key_count": 219,
+        "checkpoint_key_count": 219
+      }
+    },
+    {
+      "name": "strict_state_load",
+      "passed": true,
+      "required": true,
+      "details": {
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    {
+      "name": "finite_forward_pass",
+      "passed": true,
+      "required": true,
+      "details": {
+        "prompt": "Tool schemas describe available actions. A valid JSON object contains",
+        "input_tokens": 10,
+        "logits_shape": [
+          1,
+          10,
+          32000
+        ],
+        "loss": 5.595614433288574,
+        "logits_finite": true
+      }
+    },
+    {
+      "name": "constructed_model_parameter_count",
+      "passed": true,
+      "required": true,
+      "details": 200184576
+    },
+    {
+      "name": "state_keys_and_shapes_exact",
+      "passed": true,
+      "required": true,
+      "details": {
+        "missing": [],
+        "unexpected": [],
+        "shape_mismatches": {},
+        "expected_key_count": 219,
+        "checkpoint_key_count": 219
+      }
+    },
+    {
+      "name": "strict_state_load",
+      "passed": true,
+      "required": true,
+      "details": {
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    {
+      "name": "deterministic_checkpoint_reload",
+      "passed": true,
+      "required": true,
+      "details": {
+        "max_abs_logit_difference": 0.0,
+        "tolerance": 1e-05
+      }
+    },
+    {
+      "name": "forward_benchmark_completed",
+      "passed": true,
+      "required": true,
+      "details": {
+        "sequence_length": 512,
+        "repeats": 5,
+        "mean_forward_seconds": 0.02963562520000096,
+        "tokens_per_second": 17276.504090758423,
+        "peak_gpu_memory_gib": 0.443359375
+      }
+    },
+    {
+      "name": "generation_completed",
+      "passed": true,
+      "required": true,
+      "details": [
+        {
+          "new_token_count": 64,
+          "token_diversity": 0.15625,
+          "stopped_on_eos": false
+        },
+        {
+          "new_token_count": 64,
+          "token_diversity": 0.515625,
+          "stopped_on_eos": false
+        },
+        {
+          "new_token_count": 64,
+          "token_diversity": 0.421875,
+          "stopped_on_eos": false
+        },
+        {
+          "new_token_count": 58,
+          "token_diversity": 0.6724137931034483,
+          "stopped_on_eos": true
+        }
+      ]
+    },
+    {
+      "name": "generation_has_substantive_continuations",
+      "passed": true,
+      "required": true,
+      "details": {
+        "substantive_samples": 4,
+        "total_samples": 4
+      }
+    },
+    {
+      "name": "generation_continuations_not_all_identical",
+      "passed": true,
+      "required": true,
+      "details": {
+        "distinct_continuations": 4
+      }
+    },
+    {
+      "name": "generation_not_uniformly_degenerate",
+      "passed": true,
+      "required": true,
+      "details": {
+        "low_diversity_samples": 0,
+        "total_samples": 4
+      }
+    },
+    {
+      "name": "validation_corpus_available",
+      "passed": true,
+      "required": true,
+      "details": {
+        "general": 1,
+        "structured": 1
+      }
+    },
+    {
+      "name": "general_validation_token_count",
+      "passed": true,
+      "required": true,
+      "details": {
+        "actual": 524288,
+        "expected": 524288
+      }
+    },
+    {
+      "name": "general_validation_loss_matches",
+      "passed": true,
+      "required": true,
+      "details": {
+        "reproduced": 3.1374512799084187,
+        "recorded": 3.1373748779296875,
+        "absolute_difference": 7.64019787311554e-05,
+        "tolerance": 0.03
+      }
+    },
+    {
+      "name": "structured_validation_token_count",
+      "passed": true,
+      "required": true,
+      "details": {
+        "actual": 524288,
+        "expected": 524288
+      }
+    },
+    {
+      "name": "structured_validation_loss_matches",
+      "passed": true,
+      "required": true,
+      "details": {
+        "reproduced": 0.947826991789043,
+        "recorded": 0.9478225708007812,
+        "absolute_difference": 4.4209882616996765e-06,
+        "tolerance": 0.03
+      }
+    }
+  ],
+  "warnings": [
+    "run/summary.json has status='checkpointing' even though progress is 1.0 and metrics.jsonl contains the completed final-checkpoint event.",
+    "run/summary.json has last_loss=null; the final train and validation rows remain available in metrics.jsonl."
+  ],
+  "results": {
+    "environment": {
+      "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+      "torch": "2.11.0+cu128",
+      "cuda_runtime": "12.8",
+      "gpu": "Tesla T4",
+      "gpu_count": 1
+    },
+    "repository": {
+      "repo_id": "vaibhav-mugulavalli-2004/ToolCall-200M-checkpoints",
+      "requested_revision": "c2aaf92f60e061867bf360053d7e717a30c58b98",
+      "resolved_revision": "c2aaf92f60e061867bf360053d7e717a30c58b98",
+      "file_count": 16,
+      "files": {
+        ".gitattributes": 1519,
+        "artifacts/deepspeed_zero2.json": 638,
+        "artifacts/model_config.json": 363,
+        "artifacts/run_config.json": 1962,
+        "artifacts/toolcall_spm_32k.model": 763095,
+        "resume/global_step00015281/mp_rank_00_model_states.pt": 400463445,
+        "resume/global_step00015281/zero_pp_rank_0_mp_rank_00_optim_states.pt": 1201121919,
+        "resume/global_step00015281/zero_pp_rank_1_mp_rank_00_optim_states.pt": 1201121983,
+        "resume/latest": 19,
+        "run/config.json": 1962,
+        "run/manifest.json": 3087,
+        "run/metrics.jsonl": 73747,
+        "run/model_config.json": 363,
+        "run/summary.json": 669,
+        "run/tensorboard/events.out.tfevents.1786855630.86b719bca25e.211.0": 76102,
+        "run/wandb_run_id.txt": 13
+      },
+      "qualified_revision": "c2aaf92f60e061867bf360053d7e717a30c58b98"
+    },
+    "model_config": {
+      "vocab_size": 32000,
+      "sequence_length": 2048,
+      "num_layers": 24,
+      "num_heads": 12,
+      "hidden_size": 768,
+      "intermediate_size": 2048,
+      "activation": "swiglu",
+      "num_kv_heads": 4,
+      "rope_base": 10000.0,
+      "rms_norm_epsilon": 1e-05,
+      "dropout": 0.0,
+      "tie_embeddings": false,
+      "gradient_checkpointing": true,
+      "expected_parameter_count": 200184576
+    },
+    "run_summary": {
+      "best_general_loss": 3.1373748779296875,
+      "best_structured_loss": 0.938720703125,
+      "global_source_cursor": 4007778432,
+      "last_hub_sync_step": 15281,
+      "last_loss": null,
+      "loss_ema": 2.859999747467781,
+      "optimizer_step": 15281,
+      "optimizer_steps_total": 15281,
+      "prediction_tokens_seen": 4005822464,
+      "prediction_tokens_total": 4005822464,
+      "progress_fraction": 1.0,
+      "run_name": "toolcall_200m_pretrain_4b_seed42",
+      "started_at": "2026-08-16T04:46:23.804076+00:00",
+      "status": "checkpointing",
+      "stop_reason": null,
+      "total_training_seconds": 380047.59357189806,
+      "updated_at": "2026-08-16T09:00:38.529327+00:00",
+      "wandb_run_id": "f855258c82fd"
+    },
+    "manifest_token_plan": {
+      "gradient_accumulation_steps": 32,
+      "micro_batch_size_per_gpu": 2,
+      "optimizer_steps": 15281,
+      "prediction_tokens_per_step": 262144,
+      "sequence_length": 2048,
+      "source_tokens_per_step": 262272,
+      "total_prediction_tokens": 4005822464,
+      "total_source_tokens": 4007778432,
+      "unused_source_tokens": 56640,
+      "warmup_steps": 306,
+      "world_size": 2
+    },
+    "metadata_audit": {
+      "metric_rows_available": 132,
+      "first_logged_optimizer_step": 14690,
+      "last_logged_optimizer_step": 15281,
+      "final_validation": {
+        "general_final": {
+          "loss": 3.1373748779296875,
+          "optimizer_step": 15281,
+          "perplexity": 23.043295925752464,
+          "prediction_tokens_seen": 4005822464,
+          "split": "general_final",
+          "tokens_evaluated": 524288,
+          "type": "validation"
+        },
+        "structured_final": {
+          "loss": 0.9478225708007812,
+          "optimizer_step": 15281,
+          "perplexity": 2.580085584837015,
+          "prediction_tokens_seen": 4005822464,
+          "split": "structured_final",
+          "tokens_evaluated": 524288,
+          "type": "validation"
+        }
+      },
+      "completion_event": {
+        "event": "checkpoint_saved",
+        "optimizer_step": 15281,
+        "prediction_tokens_seen": 4005822464,
+        "reason": "completed",
+        "sync_to_hub": true,
+        "tag": "global_step00015281",
+        "timestamp": "2026-08-16T09:00:38.529066+00:00",
+        "type": "event"
+      }
+    },
+    "tokenizer": {
+      "vocab_size": 32000,
+      "bos_id": 2,
+      "eos_id": 3,
+      "pad_id": 0,
+      "unk_id": 1,
+      "special_pieces": [
+        {
+          "id": 0,
+          "piece": "<|pad|>"
+        },
+        {
+          "id": 1,
+          "piece": "<|unk|>"
+        },
+        {
+          "id": 2,
+          "piece": "<|bos|>"
+        },
+        {
+          "id": 3,
+          "piece": "<|eos|>"
+        },
+        {
+          "id": 4,
+          "piece": "<|system|>"
+        },
+        {
+          "id": 5,
+          "piece": "<|user|>"
+        },
+        {
+          "id": 6,
+          "piece": "<|assistant|>"
+        },
+        {
+          "id": 7,
+          "piece": "<|tool_schema|>"
+        },
+        {
+          "id": 8,
+          "piece": "<|tool_call|>"
+        },
+        {
+          "id": 9,
+          "piece": "<|tool_result|>"
+        },
+        {
+          "id": 10,
+          "piece": "<|json|>"
+        },
+        {
+          "id": 11,
+          "piece": "<|end|>"
+        },
+        {
+          "id": 12,
+          "piece": "<|endoftext|>"
+        }
+      ],
+      "probes": [
+        {
+          "text": "The capital of France is Paris.",
+          "token_count": 7,
+          "min_id": 307,
+          "max_id": 31923,
+          "decoded": "The capital of France is Paris."
+        },
+        {
+          "text": "def fibonacci(n):",
+          "token_count": 6,
+          "min_id": 498,
+          "max_id": 31934,
+          "decoded": "def fibonacci(n):"
+        },
+        {
+          "text": "{\"name\":\"calendar.create_event\",\"arguments\":{\"title\":\"Project sync\"}}",
+          "token_count": 16,
+          "min_id": 329,
+          "max_id": 31927,
+          "decoded": "{\"name\":\"calendar.create_event\",\"arguments\":{\"title\":\"Project sync\"}}"
+        },
+        {
+          "text": "<|user|> Schedule a project meeting tomorrow at 3 PM. <|assistant|>",
+          "token_count": 13,
+          "min_id": 5,
+          "max_id": 31923,
+          "decoded": "<|user|> Schedule a project meeting tomorrow at 3 PM. <|assistant|>"
+        }
+      ]
+    },
+    "checkpoint_root_keys": [
+      "best_general_loss",
+      "best_structured_loss",
+      "buffer_names",
+      "checkpoint_parallel_dimensions",
+      "config_fingerprint",
+      "data_sampler",
+      "dp_world_size",
+      "ds_config",
+      "ds_version",
+      "frozen_param_fragments",
+      "frozen_param_shapes",
+      "general_fingerprint",
+      "global_samples",
+      "global_source_cursor",
+      "global_steps",
+      "last_hub_sync_step",
+      "loss_ema",
+      "lr_scheduler",
+      "module",
+      "mp_world_size",
+      "optimizer",
+      "optimizer_step",
+      "param_shapes",
+      "prediction_tokens_seen",
+      "random_ltd",
+      "rng_states",
+      "shared_params",
+      "skipped_steps",
+      "sparse_tensor_module_names",
+      "structured_fingerprint",
+      "total_training_seconds",
+      "train_fingerprint",
+      "version",
+      "wandb_run_id",
+      "world_size"
+    ],
+    "state_tensors": {
+      "tensor_count": 219,
+      "parameter_count": 200184576,
+      "dtype_counts": {
+        "torch.float16": 219
+      },
+      "zero_tensors": [],
+      "selected_statistics": {
+        "token_embedding.weight": {
+          "min": -0.1356201171875,
+          "max": 0.1400146484375,
+          "mean": 1.1472632650111336e-05,
+          "std": 0.024451283738017082
+        },
+        "final_norm.weight": {
+          "min": 1.6640625,
+          "max": 2.44140625,
+          "mean": 2.229114532470703,
+          "std": 0.11074569076299667
+        },
+        "lm_head.weight": {
+          "min": -0.216796875,
+          "max": 0.2257080078125,
+          "mean": 4.855541556025855e-05,
+          "std": 0.03632359206676483
+        }
+      }
+    },
+    "forward_probe": {
+      "prompt": "Tool schemas describe available actions. A valid JSON object contains",
+      "input_tokens": 10,
+      "logits_shape": [
+        1,
+        10,
+        32000
+      ],
+      "loss": 5.595614433288574,
+      "logits_finite": true
+    },
+    "performance": {
+      "sequence_length": 512,
+      "repeats": 5,
+      "mean_forward_seconds": 0.02963562520000096,
+      "tokens_per_second": 17276.504090758423,
+      "peak_gpu_memory_gib": 0.443359375
+    },
+    "generation_samples": [
+      {
+        "prompt": "The capital of France is",
+        "continuation": "the capital of the country.\nThe capital of France is the capital of the country. It is the capital of the country. It is the capital of the country.\nThe capital of France is the capital of the country. It is the capital of the country. It is the capital of the country.\nThe",
+        "full_text": "The capital of France is the capital of the country.\nThe capital of France is the capital of the country. It is the capital of the country. It is the capital of the country.\nThe capital of France is the capital of the country. It is the capital of the country. It is the capital of the country.\nThe",
+        "prompt_token_count": 5,
+        "new_token_count": 64,
+        "unique_new_tokens": 10,
+        "token_diversity": 0.15625,
+        "elapsed_seconds": 1.7470259950000013,
+        "tokens_per_second": 36.63368500707395,
+        "stopped_on_eos": false
+      },
+      {
+        "prompt": "def fibonacci(n):",
+        "continuation": "\n    \"\"\"\n    Compute the number of elements in the sequence.\n\n    Parameters\n    ----------\n    n : int\n        The number of elements in the sequence.\n    \"\"\"\n    n = int(n)\n    if n < 0:\n        raise ValueError(\"n must be greater than zero",
+        "full_text": "def fibonacci(n):\n    \"\"\"\n    Compute the number of elements in the sequence.\n\n    Parameters\n    ----------\n    n : int\n        The number of elements in the sequence.\n    \"\"\"\n    n = int(n)\n    if n < 0:\n        raise ValueError(\"n must be greater than zero",
+        "prompt_token_count": 6,
+        "new_token_count": 64,
+        "unique_new_tokens": 33,
+        "token_diversity": 0.515625,
+        "elapsed_seconds": 1.8391189729999837,
+        "tokens_per_second": 34.799271248669,
+        "stopped_on_eos": false
+      },
+      {
+        "prompt": "{\"name\":\"calendar.create_event\",\"arguments\":",
+        "continuation": "{\"body\": \"sample_body_b4f9f9f9\", \"body\": \"sample_body_b4f9f9f9\"}, \"confidence\": 0.93, \"decision\": \"call\", \"missing_required_fields\": [], \"tool_name\": \"GitHub_v",
+        "full_text": "{\"name\":\"calendar.create_event\",\"arguments\": {\"body\": \"sample_body_b4f9f9f9\", \"body\": \"sample_body_b4f9f9f9\"}, \"confidence\": 0.93, \"decision\": \"call\", \"missing_required_fields\": [], \"tool_name\": \"GitHub_v",
+        "prompt_token_count": 11,
+        "new_token_count": 64,
+        "unique_new_tokens": 27,
+        "token_diversity": 0.421875,
+        "elapsed_seconds": 2.2711686420000206,
+        "tokens_per_second": 28.179325311413585,
+        "stopped_on_eos": false
+      },
+      {
+        "prompt": "<|user|>\nSchedule a project meeting tomorrow at 3 PM.\n<|tool_schema|>\n[{\"name\":\"calendar.create_event\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"time\":{\"type\":\"string\"}},\"required\":[\"title\",\"time\"]}}]\n<|assistant|>\n",
+        "continuation": "{\"arguments\": {}, \"confidence\": 0.97, \"decision\": \"ask_clarification\", \"missing_required_fields\": [\"body\"], \"tool_name\": \"GitHub_v3_REST_API_projects_locations_repos_create_event\"}",
+        "full_text": "<|user|>\nSchedule a project meeting tomorrow at 3 PM.\n<|tool_schema|>\n[{\"name\":\"calendar.create_event\",\"parameters\":{\"type\":\"object\",\"properties\":{\"title\":{\"type\":\"string\"},\"time\":{\"type\":\"string\"}},\"required\":[\"title\",\"time\"]}}]\n<|assistant|>\n{\"arguments\": {}, \"confidence\": 0.97, \"decision\": \"ask_clarification\", \"missing_required_fields\": [\"body\"], \"tool_name\": \"GitHub_v3_REST_API_projects_locations_repos_create_event\"}",
+        "prompt_token_count": 55,
+        "new_token_count": 58,
+        "unique_new_tokens": 39,
+        "token_diversity": 0.6724137931034483,
+        "elapsed_seconds": 1.5638001840000015,
+        "tokens_per_second": 37.08913747000809,
+        "stopped_on_eos": true
+      }
+    ],
+    "generation_samples_file": "/content/toolcall_200m_qualification/toolcall_200m_generation_samples.txt",
+    "validation_shards": {
+      "general": [
+        "/content/toolcall_validation/validation_general_shard_00000.bin"
+      ],
+      "structured": [
+        "/content/toolcall_validation/validation_structured_shard_00000.bin"
+      ]
+    },
+    "validation_reproduction": {
+      "general": {
+        "files": [
+          "/content/toolcall_validation/validation_general_shard_00000.bin"
+        ],
+        "sequences": 256,
+        "tokens_evaluated": 524288,
+        "loss": 3.1374512799084187,
+        "perplexity": 23.045056546414276,
+        "next_token_accuracy": 0.40622901916503906,
+        "elapsed_seconds": 18.669215194999992,
+        "tokens_per_second": 28083.02301536571
+      },
+      "structured": {
+        "files": [
+          "/content/toolcall_validation/validation_structured_shard_00000.bin"
+        ],
+        "sequences": 256,
+        "tokens_evaluated": 524288,
+        "loss": 0.947826991789043,
+        "perplexity": 2.580096991390314,
+        "next_token_accuracy": 0.8282051086425781,
+        "elapsed_seconds": 18.974314539999966,
+        "tokens_per_second": 27631.459302244755
+      }
+    },
+    "interpretation": "This is a base-model checkpoint health check. Before SFT, instruction following and valid tool-action JSON are not pass criteria; strict loading, finite tensors/logits, reproducible validation, and non-degenerate text generation are the relevant gates."
+  },
+  "finished_at_unix": 1786876993.8799362,
+  "required_failures": [],
+  "updated_at_unix": 1786876993.8799403
+}

@@ -1,0 +1,54 @@
+=== SAMPLE 1 ===
+PROMPT:
+The capital of France is
+
+GREEDY CONTINUATION:
+the capital of the country.
+The capital of France is the capital of the country. It is the capital of the country. It is the capital of the country.
+The capital of France is the capital of the country. It is the capital of the country. It is the capital of the country.
+The
+
+TOKENS: 64 | DIVERSITY: 0.156 | TOKENS/S: 36.63
+
+=== SAMPLE 2 ===
+PROMPT:
+def fibonacci(n):
+
+GREEDY CONTINUATION:
+
+    """
+    Compute the number of elements in the sequence.
+
+    Parameters
+    ----------
+    n : int
+        The number of elements in the sequence.
+    """
+    n = int(n)
+    if n < 0:
+        raise ValueError("n must be greater than zero
+
+TOKENS: 64 | DIVERSITY: 0.516 | TOKENS/S: 34.80
+
+=== SAMPLE 3 ===
+PROMPT:
+{"name":"calendar.create_event","arguments":
+
+GREEDY CONTINUATION:
+{"body": "sample_body_b4f9f9f9", "body": "sample_body_b4f9f9f9"}, "confidence": 0.93, "decision": "call", "missing_required_fields": [], "tool_name": "GitHub_v
+
+TOKENS: 64 | DIVERSITY: 0.422 | TOKENS/S: 28.18
+
+=== SAMPLE 4 ===
+PROMPT:
+<|user|>
+Schedule a project meeting tomorrow at 3 PM.
+<|tool_schema|>
+[{"name":"calendar.create_event","parameters":{"type":"object","properties":{"title":{"type":"string"},"time":{"type":"string"}},"required":["title","time"]}}]
+<|assistant|>
+
+
+GREEDY CONTINUATION:
+{"arguments": {}, "confidence": 0.97, "decision": "ask_clarification", "missing_required_fields": ["body"], "tool_name": "GitHub_v3_REST_API_projects_locations_repos_create_event"}
+
+TOKENS: 58 | DIVERSITY: 0.672 | TOKENS/S: 37.09
