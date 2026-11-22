@@ -1,0 +1,13 @@
+model,category,n,strict_json_pct,valid_envelope_pct,tool_correct_pct,exact_call_pct,decision_proxy_pct,length_or_context_stops
+sft_v4,simple_python,400,89.75,82.75,81.0,27.75,,9
+sft_v4,live_simple,258,91.09,81.78,60.08,17.44,,14
+sft_v4,live_relevance,16,75.0,62.5,,,56.25,1
+sft_v4,irrelevance,240,98.75,95.0,,,65.42,1
+main_dpo,simple_python,400,82.5,80.25,78.25,20.25,,36
+main_dpo,live_simple,258,81.4,75.19,53.88,11.63,,33
+main_dpo,live_relevance,16,68.75,62.5,,,56.25,3
+main_dpo,irrelevance,240,94.58,91.67,,,57.92,10
+format_only_dpo,simple_python,400,86.25,77.75,74.75,24.75,,7
+format_only_dpo,live_simple,258,91.09,80.62,54.65,17.05,,9
+format_only_dpo,live_relevance,16,68.75,62.5,,,56.25,0
+format_only_dpo,irrelevance,240,97.08,91.67,,,69.17,0
