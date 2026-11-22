@@ -7,7 +7,7 @@ training never downloads or tokenizes raw text.
 ```text
 experiments/scaling/
 ├── README.md
-├── DATA_SPLIT.md    # base/CPT/SFT/preference stage boundaries
+├── data_split.md    # base/CPT/SFT/preference stage boundaries
 ├── scaling_data/     # CPU/High-RAM Colab: build the reusable data bundle
 └── scaling_runs/     # T4 Colab: train M13, M30, M60 and inspect dashboards
 ```

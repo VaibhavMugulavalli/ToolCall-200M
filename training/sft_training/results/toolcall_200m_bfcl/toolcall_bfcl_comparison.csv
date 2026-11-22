@@ -1,0 +1,5 @@
+BFCL category,Examples,FunctionGemma published (%),sft_v4 exact match (%),sft_v4 parse success (%),corrective_v2 exact match (%),corrective_v2 parse success (%)
+Simple,400,61.6,28.5,96.5,18.0,60.25
+Live simple,258,36.2,15.5,92.64,11.63,75.97
+Relevance,16,61.1,87.5,93.75,81.25,87.5
+Irrelevance,240,73.7,65.83,99.17,66.25,84.17

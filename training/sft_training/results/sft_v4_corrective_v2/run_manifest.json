@@ -1,0 +1,16 @@
+{
+  "benchmark_sha256": "b8fa3de59b4665d7e7d6f41c4f261c6cd9bc3071e299fa27c5ee4d03f3c6c22d",
+  "checkpoint_path": "corrective_v2/final/model.safetensors",
+  "checkpoint_repository": "vaibhav-mugulavalli-2004/ToolCall-200M-Comprehensive-SFT-v4-checkpoints",
+  "checkpoint_sha256": "b3a9ee084c79b5b562da5ef0cb3d598a103ae3c05fe78415dd84ea4dc7d1832d",
+  "decoding": {
+    "max_new_tokens": 192,
+    "method": "greedy_argmax",
+    "repair": false
+  },
+  "prediction_rows": 600,
+  "prediction_sha256": "737583030d7f43c0a88f56b021d965aed1acedf073418ca0852d617cade470ea",
+  "stage": "corrective_v2",
+  "status": "COMPLETE",
+  "tokenizer_sha256": "427581f5bf5a38ab9ce5b8900fead0780baae72cdef5e0b1761da6349302ff2b"
+}

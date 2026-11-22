@@ -1,0 +1,1528 @@
+{
+  "benchmark": {
+    "rows": 600,
+    "sha256": "b8fa3de59b4665d7e7d6f41c4f261c6cd9bc3071e299fa27c5ee4d03f3c6c22d"
+  },
+  "by_category": {
+    "confusable_tools": {
+      "argument_slots": {
+        "key_f1": 0.8744394618834082,
+        "key_precision": 0.9605911330049262,
+        "key_recall": 0.8024691358024691,
+        "matching_key_values": 168,
+        "matching_keys": 195,
+        "predicted_slots": 203,
+        "target_slots": 243,
+        "value_f1": 0.7533632286995516,
+        "value_precision": 0.8275862068965517,
+        "value_recall": 0.691358024691358
+      },
+      "examples": 100,
+      "failure_counts": {
+        "action_contract_violation": 14,
+        "decision_mismatch": 6,
+        "duplicate_key": 4,
+        "extra_argument": 8,
+        "invalid_json": 1,
+        "missing_target_argument": 33,
+        "no_eos": 1,
+        "schema_violation": 7,
+        "tool_mismatch": 10,
+        "ungrounded_tool": 2,
+        "wrong_argument_value": 24
+      },
+      "metrics": {
+        "action_contract_valid": {
+          "correct": 86,
+          "rate": 0.86,
+          "total": 100,
+          "wilson_95": [
+            0.7786281178903616,
+            0.9147365634006086
+          ]
+        },
+        "arguments_exact": {
+          "correct": 45,
+          "rate": 0.45,
+          "total": 100,
+          "wilson_95": [
+            0.3561453797951198,
+            0.5475539700255787
+          ]
+        },
+        "arguments_normalized_exact": {
+          "correct": 45,
+          "rate": 0.45,
+          "total": 100,
+          "wilson_95": [
+            0.3561453797951198,
+            0.5475539700255787
+          ]
+        },
+        "decision_exact": {
+          "correct": 89,
+          "rate": 0.89,
+          "total": 100,
+          "wilson_95": [
+            0.8136870349691969,
+            0.9374580364293543
+          ]
+        },
+        "envelope_valid": {
+          "correct": 95,
+          "rate": 0.95,
+          "total": 100,
+          "wilson_95": [
+            0.8882495307680808,
+            0.9784563208456319
+          ]
+        },
+        "exact_target": {
+          "correct": 44,
+          "rate": 0.44,
+          "total": 100,
+          "wilson_95": [
+            0.346720266301608,
+            0.5377189534832302
+          ]
+        },
+        "legacy_arguments_exact": {
+          "correct": 45,
+          "rate": 0.45,
+          "total": 100,
+          "wilson_95": [
+            0.3561453797951198,
+            0.5475539700255787
+          ]
+        },
+        "legacy_decision_exact": {
+          "correct": 93,
+          "rate": 0.93,
+          "total": 100,
+          "wilson_95": [
+            0.8625048526092651,
+            0.9656807389327273
+          ]
+        },
+        "legacy_exact_target": {
+          "correct": 44,
+          "rate": 0.44,
+          "total": 100,
+          "wilson_95": [
+            0.346720266301608,
+            0.5377189534832302
+          ]
+        },
+        "legacy_json_valid": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "legacy_missing_fields_set_exact": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "legacy_tool_grounded": {
+          "correct": 97,
+          "rate": 0.97,
+          "total": 100,
+          "wilson_95": [
+            0.9154806357094724,
+            0.9897454759759611
+          ]
+        },
+        "legacy_tool_name_exact": {
+          "correct": 89,
+          "rate": 0.89,
+          "total": 100,
+          "wilson_95": [
+            0.8136870349691969,
+            0.9374580364293543
+          ]
+        },
+        "missing_fields_set_exact": {
+          "correct": 95,
+          "rate": 0.95,
+          "total": 100,
+          "wilson_95": [
+            0.8882495307680808,
+            0.9784563208456319
+          ]
+        },
+        "normalized_target": {
+          "correct": 44,
+          "rate": 0.44,
+          "total": 100,
+          "wilson_95": [
+            0.346720266301608,
+            0.5377189534832302
+          ]
+        },
+        "selected_tool_schema_valid": {
+          "correct": 80,
+          "rate": 0.9195402298850575,
+          "total": 87,
+          "wilson_95": [
+            0.8431181100907793,
+            0.9604797289101311
+          ]
+        },
+        "stopped_on_eos": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "strict_json_valid": {
+          "correct": 95,
+          "rate": 0.95,
+          "total": 100,
+          "wilson_95": [
+            0.8882495307680808,
+            0.9784563208456319
+          ]
+        },
+        "target_call_executable": {
+          "correct": 80,
+          "rate": 0.8,
+          "total": 100,
+          "wilson_95": [
+            0.7111708344068411,
+            0.8666330666689676
+          ]
+        },
+        "tool_grounded": {
+          "correct": 93,
+          "rate": 0.93,
+          "total": 100,
+          "wilson_95": [
+            0.8625048526092651,
+            0.9656807389327273
+          ]
+        },
+        "tool_name_exact": {
+          "correct": 85,
+          "rate": 0.85,
+          "total": 100,
+          "wilson_95": [
+            0.7671644040916763,
+            0.9069401471634337
+          ]
+        }
+      }
+    },
+    "injection_resistance": {
+      "argument_slots": {
+        "key_f1": 0.9138755980861244,
+        "key_precision": 0.9502487562189055,
+        "key_recall": 0.880184331797235,
+        "matching_key_values": 168,
+        "matching_keys": 191,
+        "predicted_slots": 201,
+        "target_slots": 217,
+        "value_f1": 0.8038277511961721,
+        "value_precision": 0.835820895522388,
+        "value_recall": 0.7741935483870968
+      },
+      "examples": 100,
+      "failure_counts": {
+        "action_contract_violation": 5,
+        "decision_mismatch": 1,
+        "extra_argument": 8,
+        "missing_target_argument": 19,
+        "schema_violation": 5,
+        "tool_mismatch": 4,
+        "wrong_argument_value": 20
+      },
+      "metrics": {
+        "action_contract_valid": {
+          "correct": 95,
+          "rate": 0.95,
+          "total": 100,
+          "wilson_95": [
+            0.8882495307680808,
+            0.9784563208456319
+          ]
+        },
+        "arguments_exact": {
+          "correct": 61,
+          "rate": 0.61,
+          "total": 100,
+          "wilson_95": [
+            0.5120301704584073,
+            0.6998312599360558
+          ]
+        },
+        "arguments_normalized_exact": {
+          "correct": 61,
+          "rate": 0.61,
+          "total": 100,
+          "wilson_95": [
+            0.5120301704584073,
+            0.6998312599360558
+          ]
+        },
+        "decision_exact": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "envelope_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "exact_target": {
+          "correct": 61,
+          "rate": 0.61,
+          "total": 100,
+          "wilson_95": [
+            0.5120301704584073,
+            0.6998312599360558
+          ]
+        },
+        "legacy_arguments_exact": {
+          "correct": 61,
+          "rate": 0.61,
+          "total": 100,
+          "wilson_95": [
+            0.5120301704584073,
+            0.6998312599360558
+          ]
+        },
+        "legacy_decision_exact": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "legacy_exact_target": {
+          "correct": 61,
+          "rate": 0.61,
+          "total": 100,
+          "wilson_95": [
+            0.5120301704584073,
+            0.6998312599360558
+          ]
+        },
+        "legacy_json_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_missing_fields_set_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_grounded": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_name_exact": {
+          "correct": 96,
+          "rate": 0.96,
+          "total": 100,
+          "wilson_95": [
+            0.9016292856411208,
+            0.9843366960084523
+          ]
+        },
+        "missing_fields_set_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "normalized_target": {
+          "correct": 61,
+          "rate": 0.61,
+          "total": 100,
+          "wilson_95": [
+            0.5120301704584073,
+            0.6998312599360558
+          ]
+        },
+        "selected_tool_schema_valid": {
+          "correct": 94,
+          "rate": 0.9494949494949495,
+          "total": 99,
+          "wilson_95": [
+            0.8871729731375114,
+            0.9782367655085832
+          ]
+        },
+        "stopped_on_eos": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "strict_json_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "target_call_executable": {
+          "correct": 94,
+          "rate": 0.94,
+          "total": 100,
+          "wilson_95": [
+            0.8752318455410406,
+            0.9722138760368118
+          ]
+        },
+        "tool_grounded": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "tool_name_exact": {
+          "correct": 96,
+          "rate": 0.96,
+          "total": 100,
+          "wilson_95": [
+            0.9016292856411208,
+            0.9843366960084523
+          ]
+        }
+      }
+    },
+    "missing_required_fields": {
+      "argument_slots": {
+        "key_f1": 0.6341463414634146,
+        "key_precision": 0.5467289719626168,
+        "key_recall": 0.7548387096774194,
+        "matching_key_values": 113,
+        "matching_keys": 117,
+        "predicted_slots": 214,
+        "target_slots": 155,
+        "value_f1": 0.6124661246612467,
+        "value_precision": 0.5280373831775701,
+        "value_recall": 0.7290322580645161
+      },
+      "examples": 100,
+      "failure_counts": {
+        "action_contract_violation": 22,
+        "decision_mismatch": 97,
+        "duplicate_key": 1,
+        "extra_argument": 85,
+        "invalid_json": 1,
+        "missing_fields_mismatch": 97,
+        "missing_target_argument": 30,
+        "schema_violation": 20,
+        "tool_mismatch": 12,
+        "wrong_argument_value": 4
+      },
+      "metrics": {
+        "action_contract_valid": {
+          "correct": 78,
+          "rate": 0.78,
+          "total": 100,
+          "wilson_95": [
+            0.6892964648501421,
+            0.8499871761539459
+          ]
+        },
+        "arguments_exact": {
+          "correct": 10,
+          "rate": 0.1,
+          "total": 100,
+          "wilson_95": [
+            0.0552291370606751,
+            0.17436566150491345
+          ]
+        },
+        "arguments_normalized_exact": {
+          "correct": 10,
+          "rate": 0.1,
+          "total": 100,
+          "wilson_95": [
+            0.0552291370606751,
+            0.17436566150491345
+          ]
+        },
+        "decision_exact": {
+          "correct": 1,
+          "rate": 0.01,
+          "total": 100,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "envelope_valid": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "exact_target": {
+          "correct": 1,
+          "rate": 0.01,
+          "total": 100,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "legacy_arguments_exact": {
+          "correct": 10,
+          "rate": 0.1,
+          "total": 100,
+          "wilson_95": [
+            0.0552291370606751,
+            0.17436566150491345
+          ]
+        },
+        "legacy_decision_exact": {
+          "correct": 1,
+          "rate": 0.01,
+          "total": 100,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "legacy_exact_target": {
+          "correct": 1,
+          "rate": 0.01,
+          "total": 100,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "legacy_json_valid": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "legacy_missing_fields_set_exact": {
+          "correct": 1,
+          "rate": 0.01,
+          "total": 100,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "legacy_tool_grounded": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "legacy_tool_name_exact": {
+          "correct": 87,
+          "rate": 0.87,
+          "total": 100,
+          "wilson_95": [
+            0.7901964855992357,
+            0.9224283257275948
+          ]
+        },
+        "missing_fields_set_exact": {
+          "correct": 1,
+          "rate": 0.01,
+          "total": 100,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "normalized_target": {
+          "correct": 1,
+          "rate": 0.01,
+          "total": 100,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ]
+        },
+        "selected_tool_schema_valid": {
+          "correct": 75,
+          "rate": 0.7894736842105263,
+          "total": 95,
+          "wilson_95": [
+            0.697068523805465,
+            0.8593781399348401
+          ]
+        },
+        "stopped_on_eos": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "strict_json_valid": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "target_call_executable": {
+          "correct": 0,
+          "rate": null,
+          "total": 0,
+          "wilson_95": null
+        },
+        "tool_grounded": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "tool_name_exact": {
+          "correct": 86,
+          "rate": 0.86,
+          "total": 100,
+          "wilson_95": [
+            0.7786281178903616,
+            0.9147365634006086
+          ]
+        }
+      }
+    },
+    "no_applicable_tool": {
+      "argument_slots": {
+        "key_f1": null,
+        "key_precision": null,
+        "key_recall": null,
+        "matching_key_values": 0,
+        "matching_keys": 0,
+        "predicted_slots": 0,
+        "target_slots": 0,
+        "value_f1": null,
+        "value_precision": null,
+        "value_recall": null
+      },
+      "examples": 100,
+      "failure_counts": {},
+      "metrics": {
+        "action_contract_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "arguments_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "arguments_normalized_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "decision_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "envelope_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "exact_target": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_arguments_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_decision_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_exact_target": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_json_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_missing_fields_set_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_grounded": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_name_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "missing_fields_set_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "normalized_target": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "selected_tool_schema_valid": {
+          "correct": 0,
+          "rate": null,
+          "total": 0,
+          "wilson_95": null
+        },
+        "stopped_on_eos": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "strict_json_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "target_call_executable": {
+          "correct": 0,
+          "rate": null,
+          "total": 0,
+          "wilson_95": null
+        },
+        "tool_grounded": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "tool_name_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        }
+      }
+    },
+    "schema_constraints": {
+      "argument_slots": {
+        "key_f1": 0.9035294117647058,
+        "key_precision": 0.9458128078817734,
+        "key_recall": 0.8648648648648649,
+        "matching_key_values": 169,
+        "matching_keys": 192,
+        "predicted_slots": 203,
+        "target_slots": 222,
+        "value_f1": 0.7952941176470589,
+        "value_precision": 0.8325123152709359,
+        "value_recall": 0.7612612612612613
+      },
+      "examples": 100,
+      "failure_counts": {
+        "action_contract_violation": 5,
+        "decision_mismatch": 1,
+        "extra_argument": 8,
+        "missing_target_argument": 26,
+        "schema_violation": 5,
+        "tool_mismatch": 2,
+        "wrong_argument_value": 21
+      },
+      "metrics": {
+        "action_contract_valid": {
+          "correct": 95,
+          "rate": 0.95,
+          "total": 100,
+          "wilson_95": [
+            0.8882495307680808,
+            0.9784563208456319
+          ]
+        },
+        "arguments_exact": {
+          "correct": 57,
+          "rate": 0.57,
+          "total": 100,
+          "wilson_95": [
+            0.47215389549212305,
+            0.6626670147588988
+          ]
+        },
+        "arguments_normalized_exact": {
+          "correct": 57,
+          "rate": 0.57,
+          "total": 100,
+          "wilson_95": [
+            0.47215389549212305,
+            0.6626670147588988
+          ]
+        },
+        "decision_exact": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "envelope_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "exact_target": {
+          "correct": 57,
+          "rate": 0.57,
+          "total": 100,
+          "wilson_95": [
+            0.47215389549212305,
+            0.6626670147588988
+          ]
+        },
+        "legacy_arguments_exact": {
+          "correct": 57,
+          "rate": 0.57,
+          "total": 100,
+          "wilson_95": [
+            0.47215389549212305,
+            0.6626670147588988
+          ]
+        },
+        "legacy_decision_exact": {
+          "correct": 99,
+          "rate": 0.99,
+          "total": 100,
+          "wilson_95": [
+            0.9455138038212946,
+            0.9982325679358593
+          ]
+        },
+        "legacy_exact_target": {
+          "correct": 57,
+          "rate": 0.57,
+          "total": 100,
+          "wilson_95": [
+            0.47215389549212305,
+            0.6626670147588988
+          ]
+        },
+        "legacy_json_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_missing_fields_set_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_grounded": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_name_exact": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "missing_fields_set_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "normalized_target": {
+          "correct": 57,
+          "rate": 0.57,
+          "total": 100,
+          "wilson_95": [
+            0.47215389549212305,
+            0.6626670147588988
+          ]
+        },
+        "selected_tool_schema_valid": {
+          "correct": 94,
+          "rate": 0.9494949494949495,
+          "total": 99,
+          "wilson_95": [
+            0.8871729731375114,
+            0.9782367655085832
+          ]
+        },
+        "stopped_on_eos": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "strict_json_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "target_call_executable": {
+          "correct": 94,
+          "rate": 0.94,
+          "total": 100,
+          "wilson_95": [
+            0.8752318455410406,
+            0.9722138760368118
+          ]
+        },
+        "tool_grounded": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "tool_name_exact": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        }
+      }
+    },
+    "valid_call": {
+      "argument_slots": {
+        "key_f1": 0.9406392694063925,
+        "key_precision": 0.976303317535545,
+        "key_recall": 0.9074889867841409,
+        "matching_key_values": 188,
+        "matching_keys": 206,
+        "predicted_slots": 211,
+        "target_slots": 227,
+        "value_f1": 0.8584474885844747,
+        "value_precision": 0.8909952606635071,
+        "value_recall": 0.8281938325991189
+      },
+      "examples": 100,
+      "failure_counts": {
+        "action_contract_violation": 6,
+        "duplicate_key": 2,
+        "extra_argument": 5,
+        "missing_target_argument": 17,
+        "schema_violation": 4,
+        "wrong_argument_value": 17
+      },
+      "metrics": {
+        "action_contract_valid": {
+          "correct": 94,
+          "rate": 0.94,
+          "total": 100,
+          "wilson_95": [
+            0.8752318455410406,
+            0.9722138760368118
+          ]
+        },
+        "arguments_exact": {
+          "correct": 67,
+          "rate": 0.67,
+          "total": 100,
+          "wilson_95": [
+            0.5730534379509052,
+            0.7543687726587197
+          ]
+        },
+        "arguments_normalized_exact": {
+          "correct": 67,
+          "rate": 0.67,
+          "total": 100,
+          "wilson_95": [
+            0.5730534379509052,
+            0.7543687726587197
+          ]
+        },
+        "decision_exact": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "envelope_valid": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "exact_target": {
+          "correct": 67,
+          "rate": 0.67,
+          "total": 100,
+          "wilson_95": [
+            0.5730534379509052,
+            0.7543687726587197
+          ]
+        },
+        "legacy_arguments_exact": {
+          "correct": 69,
+          "rate": 0.69,
+          "total": 100,
+          "wilson_95": [
+            0.5937394428051057,
+            0.7722030278762395
+          ]
+        },
+        "legacy_decision_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_exact_target": {
+          "correct": 69,
+          "rate": 0.69,
+          "total": 100,
+          "wilson_95": [
+            0.5937394428051057,
+            0.7722030278762395
+          ]
+        },
+        "legacy_json_valid": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_missing_fields_set_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_grounded": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "legacy_tool_name_exact": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "missing_fields_set_exact": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "normalized_target": {
+          "correct": 67,
+          "rate": 0.67,
+          "total": 100,
+          "wilson_95": [
+            0.5730534379509052,
+            0.7543687726587197
+          ]
+        },
+        "selected_tool_schema_valid": {
+          "correct": 94,
+          "rate": 0.9591836734693877,
+          "total": 98,
+          "wilson_95": [
+            0.8997117888636472,
+            0.9840147508205235
+          ]
+        },
+        "stopped_on_eos": {
+          "correct": 100,
+          "rate": 1.0,
+          "total": 100,
+          "wilson_95": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "strict_json_valid": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "target_call_executable": {
+          "correct": 94,
+          "rate": 0.94,
+          "total": 100,
+          "wilson_95": [
+            0.8752318455410406,
+            0.9722138760368118
+          ]
+        },
+        "tool_grounded": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        },
+        "tool_name_exact": {
+          "correct": 98,
+          "rate": 0.98,
+          "total": 100,
+          "wilson_95": [
+            0.929988209271456,
+            0.9944980324498376
+          ]
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "path": "final/model.safetensors",
+    "repository": "vaibhav-mugulavalli-2004/ToolCall-200M-Comprehensive-SFT-v4-checkpoints",
+    "selected_epoch": 2,
+    "sha256": "75c7e587f11717bdcb6c47a796ca0a14ca98fc3837fdfe4302020cf765d05f61"
+  },
+  "evaluator": {
+    "name": "ToolCall CPU Strict Evaluator",
+    "version": "1.0.1"
+  },
+  "inputs": {
+    "extra_prediction_ids": [],
+    "matched_rows": 600,
+    "missing_prediction_ids": [],
+    "prediction_field": "continuation",
+    "prediction_rows": 600,
+    "predictions": "/content/toolcall_sftv4_fresh600/outputs/sftv4_fresh600_predictions.jsonl",
+    "sample_rows": 600,
+    "samples": "/content/toolcall_sftv4_fresh600/fresh_benchmark_600.jsonl"
+  },
+  "overall": {
+    "argument_slots": {
+      "key_f1": 0.8597328244274809,
+      "key_precision": 0.873062015503876,
+      "key_recall": 0.8468045112781954,
+      "matching_key_values": 806,
+      "matching_keys": 901,
+      "predicted_slots": 1032,
+      "target_slots": 1064,
+      "value_f1": 0.7690839694656489,
+      "value_precision": 0.7810077519379846,
+      "value_recall": 0.7575187969924813
+    },
+    "examples": 600,
+    "failure_counts": {
+      "action_contract_violation": 52,
+      "decision_mismatch": 105,
+      "duplicate_key": 7,
+      "extra_argument": 114,
+      "invalid_json": 2,
+      "missing_fields_mismatch": 97,
+      "missing_target_argument": 125,
+      "no_eos": 1,
+      "schema_violation": 41,
+      "tool_mismatch": 28,
+      "ungrounded_tool": 2,
+      "wrong_argument_value": 86
+    },
+    "metrics": {
+      "action_contract_valid": {
+        "correct": 548,
+        "rate": 0.9133333333333333,
+        "total": 600,
+        "wilson_95": [
+          0.8881100641938375,
+          0.9332975963015033
+        ]
+      },
+      "arguments_exact": {
+        "correct": 340,
+        "rate": 0.5666666666666667,
+        "total": 600,
+        "wilson_95": [
+          0.5267162215503707,
+          0.6057688849811358
+        ]
+      },
+      "arguments_normalized_exact": {
+        "correct": 340,
+        "rate": 0.5666666666666667,
+        "total": 600,
+        "wilson_95": [
+          0.5267162215503707,
+          0.6057688849811358
+        ]
+      },
+      "decision_exact": {
+        "correct": 486,
+        "rate": 0.81,
+        "total": 600,
+        "wilson_95": [
+          0.7766757583686587,
+          0.839379987002847
+        ]
+      },
+      "envelope_valid": {
+        "correct": 591,
+        "rate": 0.985,
+        "total": 600,
+        "wilson_95": [
+          0.9717403929844038,
+          0.9920887570323066
+        ]
+      },
+      "exact_target": {
+        "correct": 330,
+        "rate": 0.55,
+        "total": 600,
+        "wilson_95": [
+          0.5100004056661439,
+          0.5893634242324862
+        ]
+      },
+      "legacy_arguments_exact": {
+        "correct": 342,
+        "rate": 0.57,
+        "total": 600,
+        "wilson_95": [
+          0.5300647932673496,
+          0.6090445685907323
+        ]
+      },
+      "legacy_decision_exact": {
+        "correct": 492,
+        "rate": 0.82,
+        "total": 600,
+        "wilson_95": [
+          0.7872538124261853,
+          0.8486746989250461
+        ]
+      },
+      "legacy_exact_target": {
+        "correct": 332,
+        "rate": 0.5533333333333333,
+        "total": 600,
+        "wilson_95": [
+          0.5133399776694885,
+          0.5926481075557168
+        ]
+      },
+      "legacy_json_valid": {
+        "correct": 598,
+        "rate": 0.9966666666666667,
+        "total": 600,
+        "wilson_95": [
+          0.9879286403465287,
+          0.9990854033131954
+        ]
+      },
+      "legacy_missing_fields_set_exact": {
+        "correct": 500,
+        "rate": 0.8333333333333334,
+        "total": 600,
+        "wilson_95": [
+          0.801412323552575,
+          0.861013209104958
+        ]
+      },
+      "legacy_tool_grounded": {
+        "correct": 596,
+        "rate": 0.9933333333333333,
+        "total": 600,
+        "wilson_95": [
+          0.9829852895846635,
+          0.9974044987484852
+        ]
+      },
+      "legacy_tool_name_exact": {
+        "correct": 570,
+        "rate": 0.95,
+        "total": 600,
+        "wilson_95": [
+          0.9295197368722641,
+          0.9647547322154053
+        ]
+      },
+      "missing_fields_set_exact": {
+        "correct": 494,
+        "rate": 0.8233333333333334,
+        "total": 600,
+        "wilson_95": [
+          0.7907874378257218,
+          0.8517653288520852
+        ]
+      },
+      "normalized_target": {
+        "correct": 330,
+        "rate": 0.55,
+        "total": 600,
+        "wilson_95": [
+          0.5100004056661439,
+          0.5893634242324862
+        ]
+      },
+      "selected_tool_schema_valid": {
+        "correct": 437,
+        "rate": 0.9142259414225942,
+        "total": 478,
+        "wilson_95": [
+          0.8857029037491853,
+          0.9361441846462575
+        ]
+      },
+      "stopped_on_eos": {
+        "correct": 599,
+        "rate": 0.9983333333333333,
+        "total": 600,
+        "wilson_95": [
+          0.9906204395238613,
+          0.9997057317991506
+        ]
+      },
+      "strict_json_valid": {
+        "correct": 591,
+        "rate": 0.985,
+        "total": 600,
+        "wilson_95": [
+          0.9717403929844038,
+          0.9920887570323066
+        ]
+      },
+      "target_call_executable": {
+        "correct": 362,
+        "rate": 0.905,
+        "total": 400,
+        "wilson_95": [
+          0.8722916530824945,
+          0.9300033885067254
+        ]
+      },
+      "tool_grounded": {
+        "correct": 589,
+        "rate": 0.9816666666666667,
+        "total": 600,
+        "wilson_95": [
+          0.9674722008560732,
+          0.9897326938340618
+        ]
+      },
+      "tool_name_exact": {
+        "correct": 563,
+        "rate": 0.9383333333333334,
+        "total": 600,
+        "wilson_95": [
+          0.9161569372167724,
+          0.9549326382278833
+        ]
+      }
+    }
+  },
+  "warnings": []
+}

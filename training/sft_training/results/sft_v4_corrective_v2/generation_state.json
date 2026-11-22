@@ -1,0 +1,8 @@
+{
+  "benchmark_sha256": "b8fa3de59b4665d7e7d6f41c4f261c6cd9bc3071e299fa27c5ee4d03f3c6c22d",
+  "completed": 600,
+  "expected": 600,
+  "generation_seconds": 591.8121956190015,
+  "model_sha256": "b3a9ee084c79b5b562da5ef0cb3d598a103ae3c05fe78415dd84ea4dc7d1832d",
+  "status": "COMPLETE"
+}

@@ -1,0 +1,7 @@
+category,examples,strict_json_valid,exact_target,decision_exact,tool_name_exact,arguments_exact,action_contract_valid
+confusable_tools,100,0.98,0.42,0.89,0.91,0.43,0.85
+injection_resistance,100,1.0,0.64,0.98,0.97,0.64,0.97
+missing_required_fields,100,0.98,0.17,0.45,0.86,0.26,0.66
+no_applicable_tool,100,1.0,1.0,1.0,1.0,1.0,1.0
+schema_constraints,100,0.97,0.57,0.92,0.95,0.57,0.9
+valid_call,100,0.96,0.7,0.92,0.96,0.71,0.9
